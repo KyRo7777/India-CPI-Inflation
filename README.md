@@ -27,7 +27,7 @@ An Excel analysis of India's consumer price index (base 2024 = 100). It covers n
 
 ## Dashboard
 
-Pick a sector (Combined, Rural, Urban) and a month to update the category, item and state charts. The Category buttons filter the top-10 items, and the State buttons filter the state chart.
+Pick a sector (Combined, Rural, Urban) and a month to update the category, item and state charts. The Category buttons filter the top-10 items, and the State buttons, which list all 36 states and union territories, filter the state chart. Click the picture to see it at full size.
 
 ![Full dashboard: cards, trend, yearly averages, categories, top items, states and the rural-urban gap](images/dashboard.png)
 
@@ -68,7 +68,9 @@ Things the data shows that are worth knowing:
 
 ## The memo
 
-[![One-page memo: what drove inflation in the last 12 months](images/memo.png)](CPI_Memo.pdf)
+<a href="CPI_Memo.pdf"><img src="images/memo.png" width="620" alt="One-page memo: what drove inflation in the last 12 months"></a>
+
+Click the page to open the PDF.
 
 ## How to open and use the workbook
 
